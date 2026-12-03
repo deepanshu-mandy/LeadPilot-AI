@@ -21,7 +21,7 @@ using Python, Streamlit, Claude API and SQLite.
 
 - Python
 - Streamlit
-- Anthropic Claude API
+- Gemini API
 - SQLite
 - Pandas
 
@@ -35,8 +35,8 @@ using Python, Streamlit, Claude API and SQLite.
 
 3. Configure your .env file:
 
-   ANTHROPIC_API_KEY=your_api_key
-   ANTHROPIC_MODEL=your_supported_model
+   GEMINI_API_KEY=your_api_key
+   GEMINI_MODEL=your_supported_model
 
 4. Run the application:
 
